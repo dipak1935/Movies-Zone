@@ -28,7 +28,7 @@ cd Movies-Zone
 npm install
 
 # 3️⃣ Run the development server
-npm start
+npm run dev
 
 
 🔮 Future Improvements
